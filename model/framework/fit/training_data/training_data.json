@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos8a4x",
+  "slug": "rdkit-descriptors",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "200 RDKit descriptors; qed (weights set on approved drugs), MolLogP and MolMR (Crippen atom contributions) and TPSA use published constants; nothing fitted.",
+      "evidence": "model/framework/code/main.py: rdkit.Chem.Descriptors functions and QED.qed; RDKit 2024.09.5 QED.py and Crippen.cpp hold the constants in code; the fr_ patterns come from FragmentDescriptors.csv (SMARTS); no SA or natural product score; model/checkpoints holds only README.md",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and provenance.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
